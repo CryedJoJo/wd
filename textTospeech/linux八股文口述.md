@@ -233,6 +233,7 @@ epoll_wait直接返回就绪事件列表，不需要像select那样遍历所有f
 tcpdump抓包
 ping测试网络连通性
 nc ip port模拟客户端连接。
+lsof查看端口信息
 
 查看信息相关有
 find <路径> <文件名>查找文件
@@ -240,7 +241,6 @@ ps查看进程和线程
 tail查看实时日志
 top查看内存占用
 ifconfig查看网络配置
-lsof查看端口信息
 以及用命令加管道加grep过滤信息。
 
 向进程发信号使用kill。
